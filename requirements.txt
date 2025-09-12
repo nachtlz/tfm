@@ -1,0 +1,23 @@
+# Análisis de datos
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# Machine Learning
+torch==2.7.1
+scikit-learn==1.4.2
+scipy==1.13.1
+
+# NBA Data
+nba_api==1.2.1
+requests==2.31.0
+
+# Visualización y análisis
+plotly==5.22.0
+jupyter==1.0.0
+notebook==7.2.0
+
+# Utilidades
+tqdm==4.66.4
+python-dotenv==1.0.1

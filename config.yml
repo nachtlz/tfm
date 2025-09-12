@@ -1,0 +1,22 @@
+# NBA2Vec Configuration
+project:
+  name: "NBA2Vec"
+  version: "1.0.0"
+  description: "NBA Player Embeddings Model"
+
+data:
+  seasons: ["2018-19", "2019-20", "2020-21", "2021-22", "2022-23", "2023-24"]
+  min_games_played: 20
+  data_path: "data/"
+
+model:
+  embedding_dim: 8
+  hidden_dim: 128
+  num_outcomes: 23
+  learning_rate: 0.001
+  batch_size: 256
+  epochs: 100
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(levelname)s - %(message)s"
